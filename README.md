@@ -44,7 +44,5 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 ## OUTPUT
 ![image](https://github.com/VijayVarshan2008/Ex.No.-1.1---Design-and-Draft-the-given-2D-Sketches-in-modelling-software./blob/184561efc4dcc6ad1c68877021aace272edaf12b/ex%3B%201.1.png)
 
-![image](https://github.com/VijayVarshan2008/Ex.No.-1.1---Design-and-Draft-the-given-2D-Sketches-in-modelling-software./blob/3024f90ff04d07a4f22ce04c1a081fee1c5e7bbc/Ex%3B%201.1%20Drawing.pdf)
-
 ## RESULT
 Thus the given sketch is drawn and drafted using fusion 360 tool.
