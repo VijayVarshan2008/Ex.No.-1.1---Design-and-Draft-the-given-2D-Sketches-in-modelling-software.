@@ -42,7 +42,7 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
-![image](https://github.com/VijayVarshan2008/Ex.No.-1.1---Design-and-Draft-the-given-2D-Sketches-in-modelling-software./blob/49d380ce42c90a8fd5159ab823e3815c7dcbbd66/ex%3B%201.1.png)
+![image](https://github.com/VijayVarshan2008/Ex.No.-1.1---Design-and-Draft-the-given-2D-Sketches-in-modelling-software./blob/184561efc4dcc6ad1c68877021aace272edaf12b/ex%3B%201.1.png)
 
 ![image](https://github.com/VijayVarshan2008/Ex.No.-1.1---Design-and-Draft-the-given-2D-Sketches-in-modelling-software./blob/3024f90ff04d07a4f22ce04c1a081fee1c5e7bbc/Ex%3B%201.1%20Drawing.pdf)
 
